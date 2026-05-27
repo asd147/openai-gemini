@@ -31,7 +31,7 @@ Gemini API 提供了[免费](https://ai.google.dev/gemini-api/docs/pricing#free)
 
 ### 使用 Vercel 部署
 
- [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/PublicAffairs/openai-gemini&repository-name=my-openai-gemini)
+ [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/asd147/openai-gemini&repository-name=my-openai-gemini)
 - 也可以使用 [cli](https://vercel.com/docs/cli) 部署：
   `vercel deploy`
 - 本地运行：`vercel dev`
@@ -40,7 +40,7 @@ Gemini API 提供了[免费](https://ai.google.dev/gemini-api/docs/pricing#free)
 
 ### 部署到 Netlify
 
-[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/PublicAffairs/openai-gemini&integrationName=integrationName&integrationSlug=integrationSlug&integrationDescription=integrationDescription)
+[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/asd147/openai-gemini&integrationName=integrationName&integrationSlug=integrationSlug&integrationDescription=integrationDescription)
 - 也可以使用 [cli](https://docs.netlify.com/cli/get-started/) 部署：
   `netlify deploy`
 - 本地运行：`netlify dev`
@@ -53,7 +53,7 @@ Gemini API 提供了[免费](https://ai.google.dev/gemini-api/docs/pricing#free)
 
 ### 部署到 Cloudflare
 
-[![Deploy to Cloudflare Workers](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/PublicAffairs/openai-gemini)
+[![Deploy to Cloudflare Workers](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/asd147/openai-gemini)
 - 也可以手动部署，将 [`src/worker.mjs`](src/worker.mjs) 的内容粘贴到 https://workers.cloudflare.com/playground（参见那里的 `Deploy` 按钮）。
 - 也可以使用 [cli](https://developers.cloudflare.com/workers/wrangler/) 部署：
   `wrangler deploy`
@@ -63,7 +63,7 @@ Gemini API 提供了[免费](https://ai.google.dev/gemini-api/docs/pricing#free)
 
 ### 部署到 Deno
 
-详情参见[这里](https://github.com/PublicAffairs/openai-gemini/discussions/19)。
+详情参见[这里](https://github.com/asd147/openai-gemini/discussions/19)。
 
 
 ### 本地运行 - 使用 Node, Deno, Bun
